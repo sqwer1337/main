@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/main1.css">
+    <link rel="stylesheet" href="./style/main2.css">
+    <title>❤️</title>
+</head>
+<body>
+    <!-- Первая вкладка -->
+    <div class="tab tab-1 active">
+        <div class="butt" id="startBtn">Запустить</div>
+        <div style="font-size: 14px; color: gray; font-weight: 400; margin-top: 20px;">Нажми кнопку запустить</div>
+    </div>
+
+    <!-- Вторая вкладка с сердцем -->
+    <div class="tab tab-2">
+        <canvas id="heartCanvas"></canvas>
+    </div>
+
+    <!-- Музыка (атмосферное сердцебиение + мелодия) -->
+    <audio id="heartSound" preload="auto" loop>
+        <source src="./assets/1101(1).MP3">
+        Твой браузер не поддерживает аудио.
+    </audio>
+
+    <script src="./main.js"></script>
+</body>
+</html>

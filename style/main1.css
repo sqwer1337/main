@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body {
+    background-color: black;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.tab {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 1.2s ease;
+}
+
+.tab.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.tab-1 {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.butt {
+    background-color: rgba(255, 255, 255, 0.24);
+    color: white;
+    padding: 15px 23px;
+    border-radius: 50px;
+    width: 180px;
+    text-align: center;
+    cursor: pointer;
+    z-index: 10;
+    animation: pulse 2s infinite;
+    transition: all 0.3s ease;
+    user-select: none;
+}
+
+.butt:hover {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    transform: scale(1.05);
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.192); }
+    70% { box-shadow: 0 0 0 15px rgba(255, 255, 255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+}
+
+/* Волны от кнопки */
+.pulse-wave {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    animation: wave 2s ease-out forwards;
+    pointer-events: none;
+}
+
+@keyframes wave {
+    0% {
+        width: 180px;
+        height: 180px;
+        opacity: 1;
+    }
+    100% {
+        width: 2000px;
+        height: 2000px;
+        opacity: 0;
+    }
+}
